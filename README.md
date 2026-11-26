@@ -6,8 +6,7 @@
 -->
 
 <div align="center">
-  <img src="./assets/tokyo-ghoul-banner.svg" width="100%" alt="Tokyo Ghoul inspired dark purple profile banner" />
-
+ <img src="./assets/kaneki.gif" width="100%" alt="Ken Kaneki - Tokyo Ghoul" />
   <br />
 
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=B78AF7&center=true&vCenter=true&repeat=true&width=650&lines=ACCESSING+RESTRICTED+ARCHIVE...;WELCOME+TO+THE+OTHER+SIDE.;一人の人間、一人の喰種。;BUILDING+IN+THE+SHADOWS." alt="Animated typing intro" />
@@ -34,7 +33,7 @@
       <br /><br />
       <b>Alias:</b> thoryum<br />
       <b>Type:</b> Developer in progress<br />
-      <b>Origin:</b> Brazil<br />
+      <b>Origin:</b> Japan<br />
       <b>Alignment:</b> Chaotic creative<br />
       <b>Status:</b> Online, somewhere
       <br /><br />
@@ -71,8 +70,8 @@
       <br /><br />
       <b>ANIME / MANGA</b><br />
       ├─ Tokyo Ghoul<br />
-      ├─ Chainsaw Man<br />
-      └─ Outros universos sombrios
+      ├─ Hunter x Hunter <JP />
+      └─ Dragon Ball Super<JP />
       <br /><br />
       <b>AESTHETIC</b><br />
       ├─ Dark / gothic<br />
@@ -129,7 +128,7 @@
   ```text
   > establishing secure connection...
   > identity confirmed: THORYUM
-  > ghoul factor: UNKNOWN
+  > ghoul factor: KAKUJA
   > system status: STILL EVOLVING
   > next objective: BUILD SOMETHING THAT MATTERS
   ```
