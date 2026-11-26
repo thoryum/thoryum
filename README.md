@@ -43,7 +43,7 @@
       <a href="https://github.com/thoryum">GitHub</a> ·
       <a href="https://github.com/thoryum?tab=repositories">Repositories</a>
       <br /><br />
-      <sub>Adicione aqui seus outros links: Instagram, LinkedIn, Discord ou portfólio.</sub>
+      <sub>vadre retro, satanás</sub>
     </td>
     <td width="34%" valign="top">
       <h3>☽ CURRENT OPERATIONS</h3>
@@ -62,7 +62,7 @@
       <img src="https://img.shields.io/badge/Python-1A1024?style=flat-square&logo=python&logoColor=C084FC" alt="Python" />
       <img src="https://img.shields.io/badge/Git-1A1024?style=flat-square&logo=git&logoColor=C084FC" alt="Git" />
       <br /><br />
-      <sub>Edite essa lista para mostrar apenas tecnologias que você usa ou está estudando.</sub>
+      <sub>VADRE RETRO, SATANÁS!</sub>
     </td>
     <td width="33%" valign="top">
       <h3>赫 FAVORITE UNIVERSES</h3>
@@ -71,7 +71,7 @@
       <b>ANIME / MANGA</b><br />
       ├─ Tokyo Ghoul<br />
       ├─ Hunter x Hunter <JP />
-      └─ Dragon Ball Super<JP />
+      ├─ Hellsing <JP />
       <br /><br />
       <b>AESTHETIC</b><br />
       ├─ Dark / gothic<br />
